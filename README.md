@@ -65,4 +65,4 @@ The page adjusts perfectly across all screen sizes — desktop, tablet, and mobi
 
 1. Clone this repository  
    ```bash
-   git clone https://github.com/yourusername/responsive-product-landing-page.git
+   git clone https://github.com/rajnasit-dev/Responsive-Webpage.git
